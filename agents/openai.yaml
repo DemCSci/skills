@@ -1,0 +1,4 @@
+interface:
+  display_name: "代码流程图 Draw.io"
+  short_description: "分析代码并生成可编辑的 draw.io 流程图"
+  default_prompt: "使用 $code-flow-drawio 分析目标代码，生成可编辑的 draw.io 流程图，并根据后续布局或逻辑要求继续调整。"
